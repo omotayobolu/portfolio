@@ -23,12 +23,29 @@
   <body>
     <header>
       <nav>
-        <ul class="nav-links">
-          <li><a href="#about-me">About Me</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
+        <div class="nav-container">
+          <div class="logo">
+          </div>
+          <ul class="nav-links">
+            <li><a href="#about-me">About Me</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
       </nav>
+       <div class="mobile-menu" id="mobile-menu">
+        <button class="close-btn" id="close-btn">×</button>
+          <ul>
+            <li><a href="#about-me">About Me</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
     </header>
 
     <div id="about-me" class="container">
@@ -37,14 +54,16 @@
         I'm <span class="typewriter">Boluwatife Omotayo.</span>
       </h1>
       <p class="description">
-        I am a Fullstack developer based in Nigeria, Africa. I bring design
-        concepts to life and create user-friendly, responsive web interfaces.
-        With strong foundation in HTML, CSS, Javascript and React JS, I create engaging and visually appealing websites that
-        enhance user experience. On the backend, I develop scalable APIs, handle complex data operations, and ensure top-notch performance using Node.js, Express, and MongoDB. I'm dedicated, have strong work ethic and also
-        believe in the power of collaboration. I explore new programming
-        techniques regularly to improve my skills and keep up with the latest
-        technology trends.
+       As a full-stack developer, I specialize in transforming complex problems into user-friendly digital solutions. I build responsive, high-performance web applications, handling every aspect from the user interface to the underlying data operations to ensure a seamless experience.
       </p>
+      <div class="cta-section">
+        <a href="#" class="resume-btn" onclick="downloadResume()">
+          <svg fill="currentColor" viewBox="0 0 20 20">
+            <path fill-rule="evenodd" d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1zm3.293-7.707a1 1 0 011.414 0L9 10.586V3a1 1 0 112 0v7.586l1.293-1.293a1 1 0 111.414 1.414l-3 3a1 1 0 01-1.414 0l-3-3a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+          </svg>
+          My Resume
+        </a>
+      </div>
       <div class="skills">
         <h3>My skills include:</h3>
         <ul>
@@ -71,6 +90,7 @@
       <h1>My Projects</h1>
       <div class="projects" id="PortfolioProjects"></div>
     </div>
+
     <div id="contact" class="container">
       <div class="contact-form">
         <div>

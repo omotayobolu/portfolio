@@ -61,3 +61,61 @@ function portfolioProjects() {
 }
 
 document.addEventListener("DOMContentLoaded", portfolioProjects);
+
+const hamburger = document.getElementById("hamburger");
+const mobileMenu = document.getElementById("mobile-menu");
+const closeBtn = document.getElementById("close-btn");
+const mobileLinks = document.querySelectorAll(".mobile-menu a");
+
+hamburger.addEventListener("click", () => {
+  hamburger.classList.toggle("active");
+  mobileMenu.classList.toggle("active");
+});
+
+closeBtn.addEventListener("click", () => {
+  hamburger.classList.remove("active");
+  mobileMenu.classList.remove("active");
+});
+
+mobileLinks.forEach((link) => {
+  link.addEventListener("click", () => {
+    hamburger.classList.remove("active");
+    mobileMenu.classList.remove("active");
+  });
+});
+
+mobileMenu.addEventListener("click", (e) => {
+  if (e.target === mobileMenu) {
+    hamburger.classList.remove("active");
+    mobileMenu.classList.remove("active");
+  }
+});
+
+function downloadResume() {
+  const resumeUrl = "/assets/Boluwatife Omotayo fullstack resume.pdf";
+
+  const link = document.createElement("a");
+  link.href = resumeUrl;
+  link.download = "Boluwatife_Omotayo_Resume.pdf";
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
+
+  // Alternative: Open in new tab if direct download doesn't work
+  // window.open(resumeUrl, '_blank');
+}
+
+window.downloadResume = downloadResume;
+
+document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+  anchor.addEventListener("click", function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute("href"));
+    if (target) {
+      target.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+    }
+  });
+});
