@@ -21,13 +21,13 @@ const projects = [
   },
   {
     id: 3,
-    image: "./assets/timbu.png",
-    name: "Timbu Store",
-    description: "Modern e-commerce storefront with product browsing, cart management, and responsive design built for the Timbu Cloud Shop API integration.",
-    role: "Frontend developer",
-    github: "https://github.com/omotayobolu/timbu-store",
-    live: "https://timbu-stores.vercel.app/",
-    tools: ["Next.js", "TypeScript", "Tailwind CSS"],
+    image: "./assets/recruiter-chatbot-placeholder.svg",
+    name: "Recruiter AI Assistant",
+    description: "Intelligent chatbot that answers natural-language questions about job applicants using retrieval-augmented generation (RAG). Retrieves and ranks relevant candidate data, then sends context to an LLM for comprehensive answers.",
+    role: "Full-stack developer",
+    github: null,
+    live: null,
+    tools: ["LLMs", "Vector Search", "Retrieval", "RAG", "TypeScript"],
   },
 ];
 
